@@ -1,0 +1,15 @@
+.sales{
+width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 10px;
+    border-top: 10px solid rgb(124, 215, 124);
+    box shadow: 0 0 7px;
+    margin: 10px;
+    padding: 20px;
+
+
+}
+.sales ul{
+    list-style: none;
+}

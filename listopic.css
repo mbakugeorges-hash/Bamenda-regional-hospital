@@ -1,0 +1,29 @@
+
+ul{
+    list-style-type: georgian;
+}
+
+
+
+ol{
+
+}
+
+li{
+    list-style-type: none;
+    background-image: url("mark.jpg");
+    background-repeat: no-repeat;
+    padding-left: 40px;
+    background-position: left center;
+}
+
+header{
+    background-color: blue;
+    padding: 5px;
+    color: white;
+}
+nav ul li{
+    list-style-type: none;
+    display: inline-block;
+    margin-left: 20px;
+}

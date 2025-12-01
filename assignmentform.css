@@ -1,0 +1,22 @@
+
+.,
+.:before,
+.:after{
+    box-sizing: border-box;
+}
+form{
+    border: 1px solid #c6c7cc;
+    border-radius: 5px;
+    font: 14/1.4 "helvetica neue",helvetica, Arial, Sans-serif;
+    overflow: hidden;
+    width: 240px;
+}
+fieldset{
+    border: 0;
+    margin: 0;
+    padding: 0;
+}
+input{
+    border-radius: 5px;
+    font: 14/1.4 "helvetica neue", helvetica, ariel, Sans
+}

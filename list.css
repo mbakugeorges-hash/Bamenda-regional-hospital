@@ -1,0 +1,17 @@
+
+li{
+    list-style-type: none;
+    background-image: url("/classcontainer.css/coche-coche_564974-1455_6_15x15\ \(1\).jpg");
+    background-repeat: no-repeat;
+    padding-left: 20px;
+
+}
+
+    nav ul{
+        list-style-type: none;
+    }
+
+    nav ul li{
+        display: inline-block;
+        margin-left: 20px;
+    }

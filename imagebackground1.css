@@ -1,0 +1,22 @@
+.gradient{
+    width: 200px;
+    height:200px;
+    border: 2px solid black;
+    background: linear-gradient(to bottom, red 0%, green 36%, yellow,pink,black)
+
+}
+
+section{
+    border: 3px solid  blue;
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    margin-top: 30px;
+    margin-left: 30px;
+    margin: 30px;
+    margin: auto;
+    margin-top: 30px;
+    border-radius: 12px;
+
+    
+}

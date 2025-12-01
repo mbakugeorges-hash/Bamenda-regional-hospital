@@ -1,0 +1,52 @@
+
+header{
+    background-color: aqua;
+    color:white;
+    padding:20px;
+    text-align: center;
+}
+nav{
+    background-color:blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    
+}
+p{
+    background-color:blue;
+    color: white;
+}
+
+.box1{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    border-radius: 20px;
+    
+
+
+
+}
+
+.box2{
+    width: 200px;
+    width:200px;
+    border: 2px solid black;
+    border-radius: 20px;
+
+    float: right;
+}
+
+body{
+    background-image: url("/classcontainer.css/premium\ xmas.avif")
+}
+
+footer{
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    clear:  both;margin-top: 30px;
+}
+
+

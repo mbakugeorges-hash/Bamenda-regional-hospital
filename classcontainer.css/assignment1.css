@@ -1,0 +1,37 @@
+
+code{
+    background:#2db34a;
+    color-radius: 6px;
+    color:#fff;
+    display:block;
+    font: 14px/24px "source code pro",inconsolate;
+    padding: 24px 15px;
+    text-align: center;
+}
+header,section,aside,footer{
+    margin: 0 1.5% 24px 1.5%;
+    
+    
+}
+section{
+    float: left;
+    width: 20%;
+    
+    
+}
+footer{
+    clear:both;
+    margin-bottom: 0;
+    margin-top: 10px;
+}
+aside{
+    float: right;
+    width:30%;
+    margin-left: 10px;
+}
+
+section{
+    
+    margin:0 1.5%;
+    width: 30%;
+}

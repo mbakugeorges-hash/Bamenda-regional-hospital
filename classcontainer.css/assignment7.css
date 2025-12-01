@@ -1,0 +1,31 @@
+h2,
+p{
+    color: green #555;
+    font: 13px/20px "helvetica neue",Helvetica,Ariel, san-serif;
+}
+
+a{
+    color: blue#0087cc;
+}
+
+a:hovar{
+    color:#ff7b29;
+}
+
+h2{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.byline{
+    color:#9799a7;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-style: italic;
+    margin-bottom: 18px;
+}
+
+
+
+<body>
+ 

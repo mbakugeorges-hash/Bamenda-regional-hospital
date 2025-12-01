@@ -1,0 +1,25 @@
+
+div{
+    width: 250px;
+    height: 250px;
+    border: 2px solid black;
+    border-radius: 10px;
+    border-top: 10px solid purple;
+    border-bottom: 10px solid brown;
+    box-shadow: 0 0 8px;
+    padding: 20px;
+}
+.box2{
+    float: right;
+}
+
+h1{
+    background-color: blue;
+    color: white;
+}
+p{
+    background-color: blueviolet;
+    color: white;
+    
+}
+

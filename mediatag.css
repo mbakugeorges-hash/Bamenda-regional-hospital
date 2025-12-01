@@ -1,0 +1,22 @@
+
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    object-fit: cover;
+    transition: all 0.9s ease-in-out;
+    filter: saturate(0);
+    border: 5px solid blue;
+}
+
+img:hover{
+    filter:saturate(100%);
+    width: 50px;
+}
+
+h1:hover{
+    color: red;
+    transition: all 0.9s ease-in-out;
+    
+}
+

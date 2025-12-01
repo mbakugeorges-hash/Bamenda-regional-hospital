@@ -1,0 +1,26 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&display=swap');
+h1{
+    color:blue
+}
+h1:hover{
+    color:green
+}
+
+h1:nth-child(3){
+    color: green;
+    font-family: "Libertinus Keyboard", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1{
+    text-align: center;
+    text-decoration: underline red dashed;
+    text-underline-offset:10px;
+    text-shadow:15px 2px 9px red;
+    text-transform:capitalize;
+    letter-spacing: 10px;
+    font-family: "libertinus keyboard", system-ui;
+    font-weight: 400;
+    font-style: normal
+}

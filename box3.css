@@ -1,0 +1,31 @@
+
+header{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(108, 108, 218);
+    padding: 20px;
+    color: white;
+    gap: 20px;
+}
+.capsue p{
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    color: blue;
+}
+.capsue button{
+    margin-left:325px;
+    width:50px;
+    height:50px;
+    border-radius: 5px;
+    background-color: yellow;
+
+
+    
+}

@@ -1,0 +1,17 @@
+
+.board{
+    width: 200px;
+    height: 200px;
+    border: 0px solid black;
+    border-radius: 10px;
+    border-top: 5px solid purple;
+    box-shadow: 0 0 8px;
+    padding: 20px;
+}
+
+.board ul{
+    list-style: none;
+}
+.king {
+    margin-bottom: 60px;
+}

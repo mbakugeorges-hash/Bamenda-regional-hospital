@@ -1,0 +1,32 @@
+
+h1{
+    background-color: white;
+    color: blue;
+    margin-top: 5px;
+    padding: 30px;
+    text-align: center;
+}
+h3{
+    padding: 20px;
+    color: black;
+    text-align: center;
+}
+p{
+background-color: white;
+padding-left: 20px;
+text-align: center;
+}
+.birthday{
+    background-color:rgb(227, 224, 220);
+    color:rgb(130, 125, 125)
+}
+.signup-btn{
+    background-color: green;
+    margin: 20px;
+    padding: 15px;
+    width: 100px;
+    height: 50px;
+    text-align: center;
+    margin-left: 250px;
+    border-radius:10px;
+}

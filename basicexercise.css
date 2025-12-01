@@ -1,0 +1,75 @@
+
+.flower{
+    background: black;
+    color:white;
+    text-align: center;
+    padding:30px;
+    margin-bottom: 0;
+}
+.flower h1{
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+    font-weight: 700px;
+}
+
+nav.basic{
+    background: rgb(77, 70, 70);
+    color:white;
+    padding: 10px;
+}
+nav.basic ul{
+    margin: 0px;
+    padding: 0px;
+    list-style: none;
+    margin-left: 250px;
+
+}
+nav.basic li{
+    display: inline-block;
+    margin-right: 20px;
+    font-size: 17px;
+    
+}
+nav.basic a{
+    color:white;
+    text-decoration: none;
+    padding: 0px;
+}
+.caption{
+    padding:32px;
+    box-sizing: border-box;
+}
+.section1 h2{
+    font-size: 28px;
+    
+}
+.section1 div{
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    border: 5px solid red;
+    background: rgb(157, 154, 154);
+    margin: 40px;
+}
+.laptop h3{
+    background: white;
+    padding: 18px;
+    margin-top: 60px;
+    border-radius: 2px;
+    border: 5px solid green;
+    border-radius: 5px; 
+    width:150px;
+    height: 100px;
+    float: right;
+}
+
+.footer{
+    clear: both;
+    background:black;
+    color:white;
+    text-align: center;
+    padding: 5px;
+    margin-top: 20px;
+    font-size: 15px;
+}

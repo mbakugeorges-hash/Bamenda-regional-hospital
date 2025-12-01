@@ -1,0 +1,38 @@
+
+body{
+    background-color: black;
+    color: white;
+}
+
+img{
+    border:  20px solid white;
+    border-radius: 10px;
+    width: 200px;
+    object-fit: cover;
+    filter: saturate(0);
+    height: 200px;<
+    transition: all 0.5 ease-in-out;
+    margin: 10px;
+
+    transition: all 0.8 ease-in-out;
+    
+
+
+}
+img:hover{
+    filter: saturate(100%);
+    width: 50px;
+
+}
+h1:hover{
+    color: red;
+    transition: all 0.5s ease-in-out;
+}
+
+video{
+    width: 200px;
+    height: 300px;
+    border-radius: 5px;
+}
+
+
